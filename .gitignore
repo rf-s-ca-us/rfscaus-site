@@ -1,0 +1,8 @@
+# 部署打包产物（随时可重打）
+site*.zip
+
+# 图片生成的中间文件（成品已复制为 bg*/p* 命名）
+media-generation-*
+
+# v1 的单图旧文件，内容与 bg1.jpg 相同
+bg.jpg
